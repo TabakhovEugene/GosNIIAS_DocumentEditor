@@ -1,0 +1,475 @@
+.block {
+    position: relative;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    transition: all 0.2s;
+}
+
+.block:hover {
+    border-color: #4CAF50;
+}
+
+.image-block {
+    position: relative;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    transition: all 0.2s;
+}
+
+.image-block:hover {
+    border-color: #4CAF50;
+}
+
+.block h1 {
+    font-size: 32px;
+    color: #333;
+    font-weight: 700;
+}
+
+.block p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #333;
+    text-align: justify;
+    text-indent: 30px;
+}
+
+.figure-img {
+    text-align: center;
+    max-width: 600px;
+}
+
+.figure-img img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.figure-img figcaption {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #666;
+    font-style: italic;
+    padding: 10px;
+    background-color: #f1f8f4;
+    border-left: 4px solid #4CAF50;
+    border-radius: 4px;
+    text-align: left;
+}
+
+.block table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+.block table thead tr {
+    background-color: #4CAF50;
+    color: white;
+    text-align: left;
+    font-weight: 600;
+}
+
+.block table th,
+.block table td {
+    padding: 14px 18px;
+    border: 1px solid #e0e0e0;
+}
+
+.block table tbody tr {
+    background-color: white;
+    transition: background-color 0.2s;
+}
+
+.block table tbody tr:hover {
+    background-color: #f1f8f4;
+    cursor: pointer;
+}
+
+.edit-block {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    border: 2px solid #4CAF50;
+}
+
+.edit-block-textarea {
+    width: 100%;
+    height: 200px;
+    padding: 15px;
+    font-size: 16px;
+    border: 1px solid #4CAF50;
+    border-radius: 4px;
+    resize: vertical;
+    transition: all 0.2s;
+    box-sizing: border-box;
+    text-align: justify;
+}
+
+.edit-block textarea:focus {
+    outline: none;
+    border-color: #2d8659;
+}
+
+.edit-image-block {
+    margin: 0 auto 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    border: 2px solid #4CAF50;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+}
+
+.edit-image-block img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #4CAF50;
+}
+
+.btn-choice-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    width: 100%;
+    background-color: #ffffff;
+    color: #10b981;
+    border: 1px solid #10b981;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-choice-img:hover {
+    background-color: #10b981;
+    color: #ffffff;
+}
+
+.edit-image-block textarea {
+    width: 100%;
+    min-height: 80px;
+    padding: 12px 15px;
+    font-size: 14px;
+    border: 1px solid #4CAF50;
+    border-radius: 4px;
+    resize: vertical;
+    transition: all 0.2s;
+    box-sizing: border-box;
+}
+
+.edit-image-block textarea:focus {
+    outline: none;
+    border-color: #2d8659;
+}
+
+.edit-image-buttons {
+    display: flex;
+    gap: 0px;
+    justify-content: flex-start;
+}
+
+.button-save {
+    background-color: #10b981;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.button-save:hover {
+    background-color: #059669;
+}
+
+.button-cancel {
+    background-color: #ffffff;
+    color: #64748b;
+    border: 1px solid #cbd5e1;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+.button-cancel:hover {
+    background-color: #f8fafc;
+    color: #334155;
+    border-color: #94a3b8;
+}
+
+.swap-buttons {
+    position: absolute;
+    right: -35px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.swap-buttons button {
+    width: 25px;
+    height: 25px;
+    padding: 0;
+    color: white;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.swap-buttons button:hover:not(:disabled) {
+    background-color: #2d8659;
+}
+
+.swap-buttons button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.block:hover .swap-buttons,
+.image-block:hover .swap-buttons {
+    opacity: 1;
+}
+
+.edit-table-block {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    border: 2px solid #4CAF50;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.table-wrapper {
+    border-radius: 8px;
+}
+
+.editable-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.editable-table thead tr {
+    background-color: #4CAF50;
+}
+
+.editable-table th {
+    padding: 12px;
+    border: 1px solid #45a049;
+}
+
+.editable-table th input {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    outline: none;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+}
+
+.editable-table th input:focus {
+    background-color: rgba(255, 255, 255, 0.25);
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+.editable-table th input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.editable-table tbody tr {
+    transition: background-color 0.2s;
+}
+
+.editable-table tbody tr:nth-of-type(even) {
+    background-color: #f9f9f9;
+}
+
+.editable-table tbody tr:hover {
+    background-color: #f1f8f4;
+}
+
+.editable-table td {
+    padding: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.editable-table td input {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+    transition: all 0.2s;
+    box-sizing: border-box;
+}
+
+.editable-table td input:focus {
+    border-color: #4CAF50;
+    background-color: #f1f8f4;
+}
+
+.edit-table-buttons {
+    display: flex;
+    gap: 0px;
+    justify-content: flex-start;
+}
+
+.save-btn {
+    background-color: #10b981;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.save-btn:hover {
+    background-color: #059669;
+}
+
+.cancel-btn {
+    background-color: #ffffff;
+    color: #64748b;
+    border: 1px solid #cbd5e1;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+.cancel-btn:hover {
+    background-color: #f8fafc;
+    color: #334155;
+    border-color: #94a3b8;
+}
+
+.marker {
+    position: absolute;
+    top: -15px;
+    left: 150px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 20px;
+    border: 1px solid #e0e0e0;
+    z-index: 10;
+    transition: background-color 0.2s;
+}
+
+.marker:hover {
+    background-color: #c8e6c9;
+}
+
+.marker img {
+    width: 16px;
+    height: 16px;
+    display: block;
+}
+
+.marker button {
+    background: none;
+    border: none;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    color: #4a4a4a;
+    transition: color 0.2s;
+}
+
+.show-related-frags{
+    position: absolute;
+    top: -15px;
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 20px;
+    border: 1px solid #e0e0e0;
+    z-index: 10;
+    transition: background-color 0.2s;
+}
+
+.show-related-frags:hover{
+    background-color: #c8e6c9;
+}
+
+.show-related-frags button {
+    background: none;
+    border: none;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    color: #4a4a4a;
+    transition: color 0.2s;
+}
+
+.task {
+    margin-top: 20px;
+    background-color: #f4faf6;
+    border-left: 4px solid #2d8659;
+    padding: 14px 18px;
+    border-radius: 8px;
+}
+
+.task h4 {
+    margin: 0 0 6px 0;
+    font-size: 12px;
+    color: #2d8659;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    font-weight: 700;
+}
+
+.task p {
+    margin: 0;
+    font-size: 14px;
+    color: #2c3e50;
+    line-height: 1.5;
+    text-indent: 0;
+}

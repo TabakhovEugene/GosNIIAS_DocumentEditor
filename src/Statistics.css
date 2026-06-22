@@ -1,0 +1,38 @@
+.statistics {
+    width: 180px;
+    background-color: #f9f9f9;
+    border-left: 2px solid #2d8659;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    box-sizing: border-box;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.stats,
+.doc-contains {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.statistics h3 {
+    font-size: 16px;
+    color: #1a1a1a;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 8px;
+    margin-bottom: 4px;
+}
+
+.statistics p {
+    font-size: 14px;
+    color: #4a4a4a;
+    line-height: 1.6;
+    padding: 0 0 0 5px;
+    border-left: 1px dashed #e8e8e8;
+}

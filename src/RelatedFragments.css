@@ -1,0 +1,178 @@
+.related-frags {
+    margin-top: 24px;
+}
+
+.related-frags-title {
+    display: inline-block;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 14px 0;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #475569;
+    font-weight: 700;
+    border-left: 3px solid #10b981;
+    border-radius: 3px;
+    padding-left: 5px;
+}
+
+.frags-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.frag {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 10px 16px;
+    background-color: #ffffff;
+    height: 48px;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease;
+}
+
+.frag:hover {
+    border-color: #a7f3d0;
+}
+
+.frag-text {
+    margin: 0;
+    font-size: 14px;
+    color: #1e293b;
+    padding-right: 16px;
+}
+
+.frag-icons,
+.frag-actions,
+.new-frag-icons {
+    display: flex;
+    align-items: center;
+}
+
+.frag-select {
+    flex-grow: 1;
+    max-width: 65%;
+    font-size: 14px;
+    height: 30px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    color: #334155;
+    background-color: #f8fafc;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.frag-select:focus {
+    border-color: #10b981;
+    background-color: #ffffff;
+}
+
+.edit-icon,
+.delete-icon,
+.new-add-icon,
+.new-delete-icon {
+    width: 16px;
+    height: 16px;
+    padding: 6px;
+    margin-left: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    opacity: 0.5;
+    transition: all 0.2s;
+}
+
+.edit-icon:hover {
+    opacity: 1;
+    background-color: #f1f5f9;
+}
+
+.new-add-icon:hover {
+    opacity: 1;
+    background-color: #ecfdf5;
+}
+
+.delete-icon:hover,
+.new-delete-icon:hover {
+    opacity: 1;
+    background-color: #fee2e2;
+}
+
+.btn-save,
+.btn-cancel {
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-save {
+    background-color: #10b981;
+    color: #ffffff;
+    border: none;
+    margin-left: 12px;
+}
+
+.btn-save:hover {
+    background-color: #059669;
+}
+
+.btn-cancel {
+    background-color: #ffffff;
+    color: #64748b;
+    border: 1px solid #cbd5e1;
+    margin-left: 8px;
+}
+
+.btn-cancel:hover {
+    background-color: #f8fafc;
+    color: #334155;
+    border-color: #94a3b8;
+}
+
+.new-related-frag {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 12px;
+    padding: 10px 16px;
+    border: 1px dashed #34d399;
+    border-radius: 8px;
+    background-color: #f0fdf4;
+    height: 48px;
+    box-sizing: border-box;
+}
+
+.new-related-frag .frag-select {
+    max-width: 75%;
+    background-color: #ffffff;
+}
+
+.btn-add-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 14px;
+    padding: 10px 16px;
+    width: 100%;
+    background-color: #ffffff;
+    color: #10b981;
+    border: 1px solid #10b981;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-add-link:hover {
+    background-color: #10b981;
+    color: #ffffff;
+}
